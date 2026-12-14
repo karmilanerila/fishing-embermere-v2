@@ -1,8 +1,8 @@
 # Embermere — Lanterns on Black Water
 
-![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/karmilanerila/fishing-embermere-v2/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/karmilanerila/fishing-embermere-v2/reward.svg)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/karmilanerila/fishing-embermere-v2/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/karmilanerila/fishing-embermere-v2/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A complete original fishing game on a volcanic crater lake at dusk. One
 3:30 day, four spots, twelve invented species, a glowmoth lure you sink to a
