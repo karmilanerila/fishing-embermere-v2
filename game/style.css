@@ -1,0 +1,21 @@
+/* Embermere page shell: one centred canvas, nothing over the water. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #120a18; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif; color: #ffe9c4;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#lake {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: #1b1030; cursor: crosshair; touch-action: none;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, .65);
+}
+#fallback {
+  position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+  margin: 0; padding: 6px 14px; border-radius: 999px; white-space: nowrap;
+  background: rgba(18, 10, 24, .72); font-size: 13px; letter-spacing: .02em;
+  pointer-events: none; opacity: 0; transition: opacity .4s ease;
+}
+#stage:hover #fallback, #stage:focus-within #fallback { opacity: 1; }
+@media (max-width: 760px) { #fallback { display: none; } }
